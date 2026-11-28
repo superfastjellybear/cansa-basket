@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T22:44:14+00:00",
+ "updated": "2026-11-28T16:53:54+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -29,21 +29,21 @@
     {
      "pos": 1,
      "team": "Vence Basket Club",
-     "played": 2,
-     "won": 2,
+     "played": 3,
+     "won": 3,
      "lost": 0,
-     "points": 4,
-     "diff": 36,
+     "points": 6,
+     "diff": 46,
      "us": false
     },
     {
      "pos": 2,
      "team": "Cannes Basket Olympique",
-     "played": 2,
+     "played": 3,
      "won": 2,
-     "lost": 0,
-     "points": 4,
-     "diff": 16,
+     "lost": 1,
+     "points": 5,
+     "diff": 6,
      "us": false
     },
     {
@@ -131,63 +131,63 @@
    "cat": "U13",
    "competition": "Pré régional masculine U13 phase 2",
    "poule": "Poule B",
-   "rank": 3,
-   "points": 4,
-   "won": 1,
+   "rank": 2,
+   "points": 6,
+   "won": 2,
    "lost": 2,
    "last": {
-    "date": "2026-11-21T14:00:00",
-    "home": "AS Monaco Basket",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 34,
-    "scoreAway": 90
-   },
-   "next": {
     "date": "2026-11-28T15:45:00",
     "home": "CANSA Basket",
     "away": "Olympique Carros Basket Ball",
+    "cansaHome": true,
+    "scoreHome": 74,
+    "scoreAway": 46
+   },
+   "next": {
+    "date": "2026-12-05T14:00:00",
+    "home": "CANSA Basket",
+    "away": "Ol. Antibes Basket Ama",
     "cansaHome": true
    },
    "standings": [
     {
      "pos": 1,
      "team": "Ol. Antibes Basket Ama",
-     "played": 3,
-     "won": 3,
+     "played": 4,
+     "won": 4,
      "lost": 0,
-     "points": 6,
-     "diff": 123,
+     "points": 8,
+     "diff": 174,
      "us": false
     },
     {
      "pos": 2,
-     "team": "Olympique Carros Basket Ball",
-     "played": 3,
+     "team": "CANSA Basket",
+     "played": 4,
      "won": 2,
-     "lost": 1,
-     "points": 5,
-     "diff": 2,
-     "us": false
+     "lost": 2,
+     "points": 6,
+     "diff": 37,
+     "us": true
     },
     {
      "pos": 3,
-     "team": "CANSA Basket",
-     "played": 3,
-     "won": 1,
+     "team": "Olympique Carros Basket Ball",
+     "played": 4,
+     "won": 2,
      "lost": 2,
-     "points": 4,
-     "diff": 9,
-     "us": true
+     "points": 6,
+     "diff": -26,
+     "us": false
     },
     {
      "pos": 4,
      "team": "AS Monaco Basket",
-     "played": 3,
+     "played": 4,
      "won": 0,
-     "lost": 3,
-     "points": 3,
-     "diff": -134,
+     "lost": 4,
+     "points": 4,
+     "diff": -185,
      "us": false
     }
    ],
@@ -224,6 +224,8 @@
      "home": "CANSA Basket",
      "away": "Olympique Carros Basket Ball",
      "cansaHome": true,
+     "scoreHome": 74,
+     "scoreAway": 46,
      "day": 4
     },
     {
@@ -247,26 +249,36 @@
    "competition": "Départementale Masculine U15-2 Phase 2",
    "poule": "Poule C",
    "rank": 5,
-   "points": 1,
+   "points": 2,
    "won": 0,
-   "lost": 1,
+   "lost": 2,
    "last": {
-    "date": "2026-11-07T14:15:00",
-    "home": "SPCOC Basket",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 68,
-    "scoreAway": 63
-   },
-   "next": {
     "date": "2026-11-28T14:00:00",
     "home": "CANSA Basket",
     "away": "Etoile Saint Barthelemy Nice Basket",
-    "cansaHome": true
+    "cansaHome": true,
+    "scoreHome": 33,
+    "scoreAway": 66
+   },
+   "next": {
+    "date": "2026-12-05T11:30:00",
+    "home": "Trinite Sports Paillon",
+    "away": "CANSA Basket",
+    "cansaHome": false
    },
    "standings": [
     {
      "pos": 1,
+     "team": "Etoile Saint Barthelemy Nice Basket",
+     "played": 2,
+     "won": 2,
+     "lost": 0,
+     "points": 4,
+     "diff": 63,
+     "us": false
+    },
+    {
+     "pos": 2,
      "team": "Trinite Sports Paillon",
      "played": 2,
      "won": 2,
@@ -276,43 +288,33 @@
      "us": false
     },
     {
-     "pos": 2,
-     "team": "SPCOC Basket",
-     "played": 2,
-     "won": 1,
-     "lost": 1,
-     "points": 3,
-     "diff": -4,
-     "us": false
-    },
-    {
      "pos": 3,
-     "team": "Etoile Saint Barthelemy Nice Basket",
-     "played": 1,
+     "team": "SPCOC Basket",
+     "played": 3,
      "won": 1,
-     "lost": 0,
-     "points": 2,
-     "diff": 30,
+     "lost": 2,
+     "points": 4,
+     "diff": -10,
      "us": false
     },
     {
      "pos": 4,
      "team": "Saint Martin Basket Club",
-     "played": 2,
-     "won": 0,
+     "played": 3,
+     "won": 1,
      "lost": 2,
-     "points": 2,
-     "diff": -34,
+     "points": 4,
+     "diff": -28,
      "us": false
     },
     {
      "pos": 5,
      "team": "CANSA Basket",
-     "played": 1,
+     "played": 2,
      "won": 0,
-     "lost": 1,
-     "points": 1,
-     "diff": -5,
+     "lost": 2,
+     "points": 2,
+     "diff": -38,
      "us": true
     },
     {
@@ -348,6 +350,8 @@
      "home": "CANSA Basket",
      "away": "Etoile Saint Barthelemy Nice Basket",
      "cansaHome": true,
+     "scoreHome": 33,
+     "scoreAway": 66,
      "day": 3
     },
     {
