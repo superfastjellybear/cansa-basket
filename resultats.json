@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:28:17+00:00",
+ "updated": "2026-11-29T16:57:09+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -374,103 +374,103 @@
    "cat": "U18",
    "competition": "Pré régionale masculine U18 phase 2",
    "poule": "Poule B",
-   "rank": 5,
-   "points": 2,
-   "won": 1,
+   "rank": 4,
+   "points": 4,
+   "won": 2,
    "lost": 0,
    "last": {
-    "date": "2026-11-15T13:00:00",
-    "home": "Cavigal Nice Basket 06",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 57,
-    "scoreAway": 58
-   },
-   "next": {
     "date": "2026-11-29T10:00:00",
     "home": "CANSA Basket",
     "away": "Union Sportive Sophia Basket",
+    "cansaHome": true,
+    "scoreHome": 93,
+    "scoreAway": 34
+   },
+   "next": {
+    "date": "2026-12-06T10:00:00",
+    "home": "CANSA Basket",
+    "away": "US Cagnes sur Mer",
     "cansaHome": true
    },
    "standings": [
     {
      "pos": 1,
-     "team": "Menton Basket Club",
-     "played": 2,
-     "won": 2,
+     "team": "AC Golfe Juan Vallauris",
+     "played": 3,
+     "won": 3,
      "lost": 0,
-     "points": 4,
-     "diff": 26,
+     "points": 6,
+     "diff": 46,
      "us": false
     },
     {
      "pos": 2,
-     "team": "AC Golfe Juan Vallauris",
-     "played": 2,
+     "team": "Cavigal Nice Basket 06",
+     "played": 3,
      "won": 2,
-     "lost": 0,
-     "points": 4,
-     "diff": 19,
+     "lost": 1,
+     "points": 5,
+     "diff": 90,
      "us": false
     },
     {
      "pos": 3,
-     "team": "Cavigal Nice Basket 06",
-     "played": 2,
-     "won": 1,
+     "team": "Menton Basket Club",
+     "played": 3,
+     "won": 2,
      "lost": 1,
-     "points": 3,
-     "diff": 38,
+     "points": 5,
+     "diff": -26,
      "us": false
     },
     {
      "pos": 4,
-     "team": "ES Villeneuve Loubet Basket",
-     "played": 1,
-     "won": 1,
-     "lost": 0,
-     "points": 2,
-     "diff": 27,
-     "us": false
-    },
-    {
-     "pos": 5,
      "team": "CANSA Basket",
-     "played": 1,
-     "won": 1,
+     "played": 2,
+     "won": 2,
      "lost": 0,
-     "points": 2,
-     "diff": 1,
+     "points": 4,
+     "diff": 60,
      "us": true
     },
     {
-     "pos": 6,
-     "team": "US Cagnes sur Mer",
-     "played": 2,
-     "won": 0,
+     "pos": 5,
+     "team": "Olympique Carros Basket Ball",
+     "played": 3,
+     "won": 1,
      "lost": 2,
-     "points": 2,
-     "diff": -21,
+     "points": 4,
+     "diff": -22,
+     "us": false
+    },
+    {
+     "pos": 6,
+     "team": "ES Villeneuve Loubet Basket",
+     "played": 2,
+     "won": 1,
+     "lost": 1,
+     "points": 3,
+     "diff": 0,
      "us": false
     },
     {
      "pos": 7,
-     "team": "Olympique Carros Basket Ball",
-     "played": 2,
+     "team": "US Cagnes sur Mer",
+     "played": 3,
      "won": 0,
-     "lost": 2,
-     "points": 2,
-     "diff": -24,
+     "lost": 3,
+     "points": 3,
+     "diff": -23,
      "us": false
     },
     {
      "pos": 8,
      "team": "Union Sportive Sophia Basket",
-     "played": 2,
+     "played": 3,
      "won": 0,
-     "lost": 2,
-     "points": 2,
-     "diff": -66,
+     "lost": 3,
+     "points": 3,
+     "diff": -125,
      "us": false
     }
    ],
@@ -496,6 +496,8 @@
      "home": "CANSA Basket",
      "away": "Union Sportive Sophia Basket",
      "cansaHome": true,
+     "scoreHome": 93,
+     "scoreAway": 34,
      "day": 3
     },
     {
@@ -652,6 +654,16 @@
     },
     {
      "pos": 6,
+     "team": "Union Sportive Sophia Basket",
+     "played": 6,
+     "won": 1,
+     "lost": 5,
+     "points": 7,
+     "diff": -104,
+     "us": false
+    },
+    {
+     "pos": 7,
      "team": "SC Mouans Sartoux Basket Ball",
      "played": 5,
      "won": 2,
@@ -661,23 +673,13 @@
      "us": false
     },
     {
-     "pos": 7,
-     "team": "Etoile Saint Barthelemy Nice Basket",
-     "played": 5,
-     "won": 0,
-     "lost": 5,
-     "points": 5,
-     "diff": -126,
-     "us": false
-    },
-    {
      "pos": 8,
-     "team": "Union Sportive Sophia Basket",
-     "played": 5,
+     "team": "Etoile Saint Barthelemy Nice Basket",
+     "played": 6,
      "won": 0,
-     "lost": 5,
-     "points": 5,
-     "diff": -138,
+     "lost": 6,
+     "points": 6,
+     "diff": -160,
      "us": false
     }
    ],
