@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:53:54+00:00",
+ "updated": "2026-11-29T07:28:17+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -20,8 +20,8 @@
     "scoreAway": 20
    },
    "next": {
-    "date": "2026-11-28T12:30:00",
-    "home": "US Grassoise 2",
+    "date": "2026-12-05T12:30:00",
+    "home": "AS Monaco Basket 2",
     "away": "CANSA Basket",
     "cansaHome": false
    },
