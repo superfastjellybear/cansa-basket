@@ -14,7 +14,7 @@
   "engagement Phase 1 - Départementale masculine U13 - 2 | cat U13 | equipe 1 | poule 200000003061864",
   "  -> U13 rang 1 dernier True prochain False",
   "engagement Départementale masculine loisir | cat SE | equipe 1 | poule 200000003066566",
-  "  -> Loisirs rang 5 dernier True prochain True",
+  "  -> Loisirs rang 6 dernier True prochain True",
   "engagement Départementale Masculine U15-2 Phase 2 | cat U15 | equipe 1 | poule 200000003066652",
   "  -> U15 rang 5 dernier True prochain True",
   "engagement Pré régional masculine U13 phase 2  | cat U13 | equipe 1 | poule 200000003066684",
@@ -23,6 +23,6 @@
   "  -> U18 rang 4 dernier True prochain True",
   "engagement Départementale masculine U11 - 2 phase 2 | cat U11 | equipe 1 | poule 200000003066753",
   "  -> U11 rang 5 dernier True prochain True",
-  "Aucun changement"
+  "resultats.json mis a jour, 6 equipes"
  ]
 }
