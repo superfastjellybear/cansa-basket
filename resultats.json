@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:05:40+00:00",
+ "updated": "2026-12-01T19:18:22+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -236,10 +236,10 @@
      "day": 5
     },
     {
-     "date": "2026-12-12T00:00:00",
-     "home": "CANSA Basket",
-     "away": "AS Monaco Basket",
-     "cansaHome": true,
+     "date": "2026-12-12T17:30:00",
+     "home": "AS Monaco Basket",
+     "away": "CANSA Basket",
+     "cansaHome": false,
      "day": 6
     }
    ]
