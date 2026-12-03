@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:07:52+00:00",
+ "updated": "2026-12-03T18:10:55+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -119,7 +119,7 @@
      "day": 4
     },
     {
-     "date": "2026-12-19T00:00:00",
+     "date": "2026-12-19T14:00:00",
      "home": "CANSA Basket",
      "away": "Cannes Basket Olympique",
      "cansaHome": true,
@@ -800,21 +800,21 @@
    "cat": "Loisirs",
    "competition": "Départementale masculine loisir",
    "poule": "Poule A",
-   "rank": 6,
-   "points": 4,
+   "rank": 5,
+   "points": 5,
    "won": 1,
-   "lost": 2,
+   "lost": 3,
    "last": {
-    "date": "2026-11-23T20:45:00",
-    "home": "Olympique Carros Basket Ball",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 59,
-    "scoreAway": 41
-   },
-   "next": {
     "date": "2026-12-02T20:00:00",
     "home": "Le Cannet Cote D'azur Basket",
+    "away": "CANSA Basket",
+    "cansaHome": false,
+    "scoreHome": 45,
+    "scoreAway": 36
+   },
+   "next": {
+    "date": "2026-12-06T10:00:00",
+    "home": "Basket Club du Pays de Fayence",
     "away": "CANSA Basket",
     "cansaHome": false
    },
@@ -832,15 +832,25 @@
     {
      "pos": 2,
      "team": "Basket Club du Pays de Fayence",
-     "played": 3,
-     "won": 3,
+     "played": 4,
+     "won": 4,
      "lost": 0,
-     "points": 6,
-     "diff": 63,
+     "points": 8,
+     "diff": 65,
      "us": false
     },
     {
      "pos": 3,
+     "team": "Union Sportive Armenienne",
+     "played": 3,
+     "won": 3,
+     "lost": 0,
+     "points": 6,
+     "diff": 125,
+     "us": false
+    },
+    {
+     "pos": 4,
      "team": "Olympique Carros Basket Ball",
      "played": 4,
      "won": 2,
@@ -850,7 +860,17 @@
      "us": false
     },
     {
-     "pos": 4,
+     "pos": 5,
+     "team": "CANSA Basket",
+     "played": 4,
+     "won": 1,
+     "lost": 3,
+     "points": 5,
+     "diff": -32,
+     "us": true
+    },
+    {
+     "pos": 6,
      "team": "ES Villeneuve Loubet Basket",
      "played": 4,
      "won": 1,
@@ -858,26 +878,6 @@
      "points": 5,
      "diff": -58,
      "us": false
-    },
-    {
-     "pos": 5,
-     "team": "Union Sportive Armenienne",
-     "played": 2,
-     "won": 2,
-     "lost": 0,
-     "points": 4,
-     "diff": 73,
-     "us": false
-    },
-    {
-     "pos": 6,
-     "team": "CANSA Basket",
-     "played": 3,
-     "won": 1,
-     "lost": 2,
-     "points": 4,
-     "diff": -23,
-     "us": true
     },
     {
      "pos": 7,
@@ -892,31 +892,31 @@
     {
      "pos": 8,
      "team": "US Grassoise",
-     "played": 1,
+     "played": 2,
      "won": 1,
-     "lost": 0,
-     "points": 2,
-     "diff": 17,
+     "lost": 1,
+     "points": 3,
+     "diff": 15,
      "us": false
     },
     {
      "pos": 9,
-     "team": "Olympique Carros Basket Ball",
-     "played": 1,
-     "won": 0,
+     "team": "Le Cannet Cote D'azur Basket",
+     "played": 3,
+     "won": 1,
      "lost": 1,
-     "points": 1,
-     "diff": -7,
+     "points": 3,
+     "diff": -57,
      "us": false
     },
     {
      "pos": 10,
-     "team": "Le Cannet Cote D'azur Basket",
+     "team": "Olympique Carros Basket Ball",
      "played": 2,
      "won": 0,
-     "lost": 1,
-     "points": 1,
-     "diff": -66,
+     "lost": 2,
+     "points": 2,
+     "diff": -59,
      "us": false
     }
    ],
@@ -953,6 +953,8 @@
      "home": "Le Cannet Cote D'azur Basket",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 45,
+     "scoreAway": 36,
      "day": 4
     },
     {
