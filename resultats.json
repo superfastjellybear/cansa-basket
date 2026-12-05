@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:10:55+00:00",
+ "updated": "2026-12-05T02:27:30+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -583,7 +583,7 @@
    "cat": "Séniors",
    "competition": "Départementale masculine seniors - Division 3",
    "poule": "Poule C",
-   "rank": 4,
+   "rank": 3,
    "points": 10,
    "won": 4,
    "lost": 2,
@@ -615,25 +615,15 @@
     {
      "pos": 2,
      "team": "US Grassoise",
-     "played": 6,
-     "won": 4,
+     "played": 7,
+     "won": 5,
      "lost": 2,
-     "points": 10,
-     "diff": 90,
+     "points": 12,
+     "diff": 123,
      "us": false
     },
     {
      "pos": 3,
-     "team": "Ol. Antibes Basket Ama",
-     "played": 6,
-     "won": 4,
-     "lost": 2,
-     "points": 10,
-     "diff": 59,
-     "us": false
-    },
-    {
-     "pos": 4,
      "team": "CANSA Basket",
      "played": 6,
      "won": 4,
@@ -641,6 +631,16 @@
      "points": 10,
      "diff": 3,
      "us": true
+    },
+    {
+     "pos": 4,
+     "team": "Ol. Antibes Basket Ama",
+     "played": 6,
+     "won": 4,
+     "lost": 2,
+     "points": 10,
+     "diff": 59,
+     "us": false
     },
     {
      "pos": 5,
@@ -675,11 +675,11 @@
     {
      "pos": 8,
      "team": "Etoile Saint Barthelemy Nice Basket",
-     "played": 6,
+     "played": 7,
      "won": 0,
-     "lost": 6,
-     "points": 6,
-     "diff": -160,
+     "lost": 7,
+     "points": 7,
+     "diff": -193,
      "us": false
     }
    ],
