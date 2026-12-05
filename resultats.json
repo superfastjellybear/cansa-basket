@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:27:30+00:00",
+ "updated": "2026-12-05T13:21:37+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -8,32 +8,32 @@
    "competition": "Départementale masculine U11 - 2 phase 2",
    "poule": "Poule C",
    "rank": 5,
-   "points": 1,
+   "points": 2,
    "won": 0,
-   "lost": 1,
+   "lost": 2,
    "last": {
-    "date": "2026-11-07T11:00:00",
-    "home": "Vence Basket Club",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 42,
-    "scoreAway": 20
-   },
-   "next": {
     "date": "2026-12-05T12:30:00",
     "home": "AS Monaco Basket 2",
     "away": "CANSA Basket",
-    "cansaHome": false
+    "cansaHome": false,
+    "scoreHome": 45,
+    "scoreAway": 21
+   },
+   "next": {
+    "date": "2026-12-19T14:00:00",
+    "home": "CANSA Basket",
+    "away": "Cannes Basket Olympique",
+    "cansaHome": true
    },
    "standings": [
     {
      "pos": 1,
      "team": "Vence Basket Club",
-     "played": 3,
-     "won": 3,
+     "played": 4,
+     "won": 4,
      "lost": 0,
-     "points": 6,
-     "diff": 46,
+     "points": 8,
+     "diff": 57,
      "us": false
     },
     {
@@ -49,31 +49,31 @@
     {
      "pos": 3,
      "team": "AS Monaco Basket",
-     "played": 2,
-     "won": 0,
+     "played": 3,
+     "won": 1,
      "lost": 2,
-     "points": 2,
-     "diff": -21,
+     "points": 4,
+     "diff": 3,
      "us": false
     },
     {
      "pos": 4,
      "team": "US Grassoise",
-     "played": 1,
+     "played": 2,
      "won": 0,
-     "lost": 1,
-     "points": 1,
-     "diff": -9,
+     "lost": 2,
+     "points": 2,
+     "diff": -20,
      "us": false
     },
     {
      "pos": 5,
      "team": "CANSA Basket",
-     "played": 1,
+     "played": 2,
      "won": 0,
-     "lost": 1,
-     "points": 1,
-     "diff": -22,
+     "lost": 2,
+     "points": 2,
+     "diff": -46,
      "us": true
     },
     {
@@ -116,6 +116,8 @@
      "home": "AS Monaco Basket 2",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 45,
+     "scoreAway": 21,
      "day": 4
     },
     {
@@ -248,57 +250,67 @@
    "cat": "U15",
    "competition": "Départementale Masculine U15-2 Phase 2",
    "poule": "Poule C",
-   "rank": 5,
-   "points": 2,
-   "won": 0,
+   "rank": 4,
+   "points": 4,
+   "won": 1,
    "lost": 2,
    "last": {
-    "date": "2026-11-28T14:00:00",
-    "home": "CANSA Basket",
-    "away": "Etoile Saint Barthelemy Nice Basket",
-    "cansaHome": true,
-    "scoreHome": 33,
-    "scoreAway": 66
-   },
-   "next": {
     "date": "2026-12-05T11:30:00",
     "home": "Trinite Sports Paillon",
     "away": "CANSA Basket",
-    "cansaHome": false
+    "cansaHome": false,
+    "scoreHome": 41,
+    "scoreAway": 95
+   },
+   "next": {
+    "date": "2026-12-19T17:45:00",
+    "home": "CANSA Basket",
+    "away": "Saint Martin Basket Club",
+    "cansaHome": true
    },
    "standings": [
     {
      "pos": 1,
      "team": "Etoile Saint Barthelemy Nice Basket",
-     "played": 2,
-     "won": 2,
+     "played": 3,
+     "won": 3,
      "lost": 0,
-     "points": 4,
-     "diff": 63,
+     "points": 6,
+     "diff": 70,
      "us": false
     },
     {
      "pos": 2,
      "team": "Trinite Sports Paillon",
-     "played": 2,
+     "played": 3,
      "won": 2,
-     "lost": 0,
-     "points": 4,
-     "diff": 13,
+     "lost": 1,
+     "points": 5,
+     "diff": -41,
      "us": false
     },
     {
      "pos": 3,
      "team": "SPCOC Basket",
-     "played": 3,
+     "played": 4,
      "won": 1,
-     "lost": 2,
-     "points": 4,
-     "diff": -10,
+     "lost": 3,
+     "points": 5,
+     "diff": -17,
      "us": false
     },
     {
      "pos": 4,
+     "team": "CANSA Basket",
+     "played": 3,
+     "won": 1,
+     "lost": 2,
+     "points": 4,
+     "diff": 16,
+     "us": true
+    },
+    {
+     "pos": 5,
      "team": "Saint Martin Basket Club",
      "played": 3,
      "won": 1,
@@ -306,16 +318,6 @@
      "points": 4,
      "diff": -28,
      "us": false
-    },
-    {
-     "pos": 5,
-     "team": "CANSA Basket",
-     "played": 2,
-     "won": 0,
-     "lost": 2,
-     "points": 2,
-     "diff": -38,
-     "us": true
     },
     {
      "pos": 6,
@@ -359,6 +361,8 @@
      "home": "Trinite Sports Paillon",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 41,
+     "scoreAway": 95,
      "day": 4
     },
     {
