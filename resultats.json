@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:54:36+00:00",
+ "updated": "2026-12-06T13:30:39+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -380,23 +380,23 @@
    "cat": "U18",
    "competition": "Pré régionale masculine U18 phase 2",
    "poule": "Poule B",
-   "rank": 5,
-   "points": 4,
-   "won": 2,
+   "rank": 3,
+   "points": 6,
+   "won": 3,
    "lost": 0,
    "last": {
-    "date": "2026-11-29T10:00:00",
-    "home": "CANSA Basket",
-    "away": "Union Sportive Sophia Basket",
-    "cansaHome": true,
-    "scoreHome": 93,
-    "scoreAway": 34
-   },
-   "next": {
     "date": "2026-12-06T10:00:00",
     "home": "CANSA Basket",
     "away": "US Cagnes sur Mer",
-    "cansaHome": true
+    "cansaHome": true,
+    "scoreHome": 67,
+    "scoreAway": 49
+   },
+   "next": {
+    "date": "2026-12-13T13:00:00",
+    "home": "Olympique Carros Basket Ball",
+    "away": "CANSA Basket",
+    "cansaHome": false
    },
    "standings": [
     {
@@ -411,16 +411,26 @@
     },
     {
      "pos": 2,
-     "team": "Menton Basket Club",
+     "team": "Cavigal Nice Basket 06",
      "played": 4,
-     "won": 2,
-     "lost": 2,
-     "points": 6,
-     "diff": -37,
+     "won": 3,
+     "lost": 1,
+     "points": 7,
+     "diff": 93,
      "us": false
     },
     {
      "pos": 3,
+     "team": "CANSA Basket",
+     "played": 3,
+     "won": 3,
+     "lost": 0,
+     "points": 6,
+     "diff": 78,
+     "us": true
+    },
+    {
+     "pos": 4,
      "team": "Olympique Carros Basket Ball",
      "played": 4,
      "won": 2,
@@ -430,53 +440,43 @@
      "us": false
     },
     {
-     "pos": 4,
-     "team": "Cavigal Nice Basket 06",
-     "played": 3,
+     "pos": 5,
+     "team": "Menton Basket Club",
+     "played": 4,
      "won": 2,
-     "lost": 1,
-     "points": 5,
-     "diff": 90,
+     "lost": 2,
+     "points": 6,
+     "diff": -37,
      "us": false
     },
     {
-     "pos": 5,
-     "team": "CANSA Basket",
-     "played": 2,
-     "won": 2,
-     "lost": 0,
+     "pos": 6,
+     "team": "ES Villeneuve Loubet Basket",
+     "played": 3,
+     "won": 1,
+     "lost": 2,
      "points": 4,
-     "diff": 60,
-     "us": true
+     "diff": -3,
+     "us": false
     },
     {
-     "pos": 6,
+     "pos": 7,
+     "team": "US Cagnes sur Mer",
+     "played": 4,
+     "won": 0,
+     "lost": 4,
+     "points": 4,
+     "diff": -41,
+     "us": false
+    },
+    {
+     "pos": 8,
      "team": "Union Sportive Sophia Basket",
      "played": 4,
      "won": 0,
      "lost": 4,
      "points": 4,
      "diff": -149,
-     "us": false
-    },
-    {
-     "pos": 7,
-     "team": "ES Villeneuve Loubet Basket",
-     "played": 2,
-     "won": 1,
-     "lost": 1,
-     "points": 3,
-     "diff": 0,
-     "us": false
-    },
-    {
-     "pos": 8,
-     "team": "US Cagnes sur Mer",
-     "played": 3,
-     "won": 0,
-     "lost": 3,
-     "points": 3,
-     "diff": -23,
      "us": false
     }
    ],
@@ -511,6 +511,8 @@
      "home": "CANSA Basket",
      "away": "US Cagnes sur Mer",
      "cansaHome": true,
+     "scoreHome": 67,
+     "scoreAway": 49,
      "day": 4
     },
     {
@@ -651,31 +653,31 @@
     {
      "pos": 5,
      "team": "Gse Metropolitains de Nice",
-     "played": 5,
-     "won": 2,
+     "played": 6,
+     "won": 3,
      "lost": 3,
-     "points": 7,
-     "diff": 18,
+     "points": 9,
+     "diff": 35,
      "us": false
     },
     {
      "pos": 6,
+     "team": "SC Mouans Sartoux Basket Ball",
+     "played": 6,
+     "won": 2,
+     "lost": 4,
+     "points": 8,
+     "diff": -140,
+     "us": false
+    },
+    {
+     "pos": 7,
      "team": "Union Sportive Sophia Basket",
      "played": 6,
      "won": 1,
      "lost": 5,
      "points": 7,
      "diff": -104,
-     "us": false
-    },
-    {
-     "pos": 7,
-     "team": "SC Mouans Sartoux Basket Ball",
-     "played": 5,
-     "won": 2,
-     "lost": 3,
-     "points": 7,
-     "diff": -123,
      "us": false
     },
     {
@@ -807,42 +809,42 @@
    "competition": "Départementale masculine loisir",
    "poule": "Poule A",
    "rank": 5,
-   "points": 5,
+   "points": 6,
    "won": 1,
-   "lost": 3,
+   "lost": 4,
    "last": {
-    "date": "2026-12-02T20:00:00",
-    "home": "Le Cannet Cote D'azur Basket",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 45,
-    "scoreAway": 36
-   },
-   "next": {
     "date": "2026-12-06T10:00:00",
     "home": "Basket Club du Pays de Fayence",
     "away": "CANSA Basket",
-    "cansaHome": false
+    "cansaHome": false,
+    "scoreHome": 53,
+    "scoreAway": 42
+   },
+   "next": {
+    "date": "2026-12-17T21:00:00",
+    "home": "CANSA Basket",
+    "away": "Union Sportive Armenienne",
+    "cansaHome": true
    },
    "standings": [
     {
      "pos": 1,
+     "team": "Basket Club du Pays de Fayence",
+     "played": 5,
+     "won": 5,
+     "lost": 0,
+     "points": 10,
+     "diff": 76,
+     "us": false
+    },
+    {
+     "pos": 2,
      "team": "Cavigal Nice Basket 06",
      "played": 4,
      "won": 4,
      "lost": 0,
      "points": 8,
      "diff": 122,
-     "us": false
-    },
-    {
-     "pos": 2,
-     "team": "Basket Club du Pays de Fayence",
-     "played": 4,
-     "won": 4,
-     "lost": 0,
-     "points": 8,
-     "diff": 65,
      "us": false
     },
     {
@@ -868,11 +870,11 @@
     {
      "pos": 5,
      "team": "CANSA Basket",
-     "played": 4,
+     "played": 5,
      "won": 1,
-     "lost": 3,
-     "points": 5,
-     "diff": -32,
+     "lost": 4,
+     "points": 6,
+     "diff": -43,
      "us": true
     },
     {
@@ -968,6 +970,8 @@
      "home": "Basket Club du Pays de Fayence",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 53,
+     "scoreAway": 42,
      "day": 5
     },
     {
