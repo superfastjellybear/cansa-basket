@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:30:39+00:00",
+ "updated": "2026-12-07T15:23:10+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -265,7 +265,7 @@
     "scoreAway": 95
    },
    "next": {
-    "date": "2026-12-19T17:45:00",
+    "date": "2026-12-19T15:45:00",
     "home": "CANSA Basket",
     "away": "Saint Martin Basket Club",
     "cansaHome": true
@@ -368,7 +368,7 @@
      "day": 4
     },
     {
-     "date": "2026-12-19T17:45:00",
+     "date": "2026-12-19T15:45:00",
      "home": "CANSA Basket",
      "away": "Saint Martin Basket Club",
      "cansaHome": true,
