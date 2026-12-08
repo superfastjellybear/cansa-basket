@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:23:10+00:00",
+ "updated": "2026-12-08T05:02:26+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -592,22 +592,22 @@
    "competition": "Départementale masculine seniors - Division 3",
    "poule": "Poule C",
    "rank": 3,
-   "points": 10,
-   "won": 4,
+   "points": 12,
+   "won": 5,
    "lost": 2,
    "last": {
-    "date": "2026-11-27T21:00:00",
-    "home": "Basket Club du Pays de Fayence",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 79,
-    "scoreAway": 64
-   },
-   "next": {
     "date": "2026-12-07T21:00:00",
     "home": "CANSA Basket",
     "away": "Union Sportive Sophia Basket",
-    "cansaHome": true
+    "cansaHome": true,
+    "scoreHome": 54,
+    "scoreAway": 52
+   },
+   "next": {
+    "date": "2026-12-15T21:00:00",
+    "home": "Etoile Saint Barthelemy Nice Basket",
+    "away": "CANSA Basket",
+    "cansaHome": false
    },
    "standings": [
     {
@@ -633,11 +633,11 @@
     {
      "pos": 3,
      "team": "CANSA Basket",
-     "played": 6,
-     "won": 4,
+     "played": 7,
+     "won": 5,
      "lost": 2,
-     "points": 10,
-     "diff": 3,
+     "points": 12,
+     "diff": 5,
      "us": true
     },
     {
@@ -673,11 +673,11 @@
     {
      "pos": 7,
      "team": "Union Sportive Sophia Basket",
-     "played": 6,
+     "played": 7,
      "won": 1,
-     "lost": 5,
-     "points": 7,
-     "diff": -104,
+     "lost": 6,
+     "points": 8,
+     "diff": -106,
      "us": false
     },
     {
@@ -751,6 +751,8 @@
      "home": "CANSA Basket",
      "away": "Union Sportive Sophia Basket",
      "cansaHome": true,
+     "scoreHome": 54,
+     "scoreAway": 52,
      "day": 7
     },
     {
