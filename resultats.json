@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:48:21+00:00",
+ "updated": "2026-12-09T21:00:16+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -157,21 +157,21 @@
     {
      "pos": 1,
      "team": "Ol. Antibes Basket Ama",
-     "played": 5,
-     "won": 5,
+     "played": 6,
+     "won": 6,
      "lost": 0,
-     "points": 10,
-     "diff": 175,
+     "points": 12,
+     "diff": 196,
      "us": false
     },
     {
      "pos": 2,
      "team": "Olympique Carros Basket Ball",
-     "played": 5,
+     "played": 6,
      "won": 3,
-     "lost": 2,
-     "points": 8,
-     "diff": 15,
+     "lost": 3,
+     "points": 9,
+     "diff": -6,
      "us": false
     },
     {
@@ -853,22 +853,22 @@
     },
     {
      "pos": 3,
+     "team": "Olympique Carros Basket Ball",
+     "played": 5,
+     "won": 3,
+     "lost": 2,
+     "points": 8,
+     "diff": 39,
+     "us": false
+    },
+    {
+     "pos": 4,
      "team": "Union Sportive Armenienne",
      "played": 3,
      "won": 3,
      "lost": 0,
      "points": 6,
      "diff": 125,
-     "us": false
-    },
-    {
-     "pos": 4,
-     "team": "Olympique Carros Basket Ball",
-     "played": 4,
-     "won": 2,
-     "lost": 2,
-     "points": 6,
-     "diff": 30,
      "us": false
     },
     {
@@ -893,6 +893,16 @@
     },
     {
      "pos": 7,
+     "team": "Le Cannet Cote D'azur Basket",
+     "played": 4,
+     "won": 1,
+     "lost": 2,
+     "points": 4,
+     "diff": -66,
+     "us": false
+    },
+    {
+     "pos": 8,
      "team": "US Cagnes sur Mer",
      "played": 4,
      "won": 0,
@@ -902,23 +912,13 @@
      "us": false
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "US Grassoise",
      "played": 2,
      "won": 1,
      "lost": 1,
      "points": 3,
      "diff": 15,
-     "us": false
-    },
-    {
-     "pos": 9,
-     "team": "Le Cannet Cote D'azur Basket",
-     "played": 3,
-     "won": 1,
-     "lost": 1,
-     "points": 3,
-     "diff": -57,
      "us": false
     },
     {
