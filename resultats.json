@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:02:26+00:00",
+ "updated": "2026-12-09T04:48:21+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -8,9 +8,9 @@
    "competition": "Départementale masculine U11 - 2 phase 2",
    "poule": "Poule C",
    "rank": 5,
-   "points": 2,
+   "points": 3,
    "won": 0,
-   "lost": 2,
+   "lost": 3,
    "last": {
     "date": "2026-12-05T12:30:00",
     "home": "AS Monaco Basket 2",
@@ -59,21 +59,21 @@
     {
      "pos": 4,
      "team": "US Grassoise",
-     "played": 2,
-     "won": 0,
+     "played": 3,
+     "won": 1,
      "lost": 2,
-     "points": 2,
-     "diff": -20,
+     "points": 4,
+     "diff": -19,
      "us": false
     },
     {
      "pos": 5,
      "team": "CANSA Basket",
-     "played": 2,
+     "played": 3,
      "won": 0,
-     "lost": 2,
-     "points": 2,
-     "diff": -46,
+     "lost": 3,
+     "points": 3,
+     "diff": -47,
      "us": true
     },
     {
@@ -109,6 +109,8 @@
      "home": "US Grassoise 2",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 29,
+     "scoreAway": 28,
      "day": 3
     },
     {
@@ -591,7 +593,7 @@
    "cat": "Séniors",
    "competition": "Départementale masculine seniors - Division 3",
    "poule": "Poule C",
-   "rank": 3,
+   "rank": 4,
    "points": 12,
    "won": 5,
    "lost": 2,
@@ -632,6 +634,16 @@
     },
     {
      "pos": 3,
+     "team": "Ol. Antibes Basket Ama",
+     "played": 7,
+     "won": 5,
+     "lost": 2,
+     "points": 12,
+     "diff": 100,
+     "us": false
+    },
+    {
+     "pos": 4,
      "team": "CANSA Basket",
      "played": 7,
      "won": 5,
@@ -639,16 +651,6 @@
      "points": 12,
      "diff": 5,
      "us": true
-    },
-    {
-     "pos": 4,
-     "team": "Ol. Antibes Basket Ama",
-     "played": 6,
-     "won": 4,
-     "lost": 2,
-     "points": 10,
-     "diff": 59,
-     "us": false
     },
     {
      "pos": 5,
@@ -663,11 +665,11 @@
     {
      "pos": 6,
      "team": "SC Mouans Sartoux Basket Ball",
-     "played": 6,
+     "played": 7,
      "won": 2,
-     "lost": 4,
-     "points": 8,
-     "diff": -140,
+     "lost": 5,
+     "points": 9,
+     "diff": -181,
      "us": false
     },
     {
