@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:00:16+00:00",
+ "updated": "2026-12-10T10:25:46+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -833,22 +833,22 @@
    "standings": [
     {
      "pos": 1,
+     "team": "Cavigal Nice Basket 06",
+     "played": 5,
+     "won": 5,
+     "lost": 0,
+     "points": 10,
+     "diff": 150,
+     "us": false
+    },
+    {
+     "pos": 2,
      "team": "Basket Club du Pays de Fayence",
      "played": 5,
      "won": 5,
      "lost": 0,
      "points": 10,
      "diff": 76,
-     "us": false
-    },
-    {
-     "pos": 2,
-     "team": "Cavigal Nice Basket 06",
-     "played": 4,
-     "won": 4,
-     "lost": 0,
-     "points": 8,
-     "diff": 122,
      "us": false
     },
     {
@@ -893,6 +893,16 @@
     },
     {
      "pos": 7,
+     "team": "US Grassoise",
+     "played": 3,
+     "won": 1,
+     "lost": 2,
+     "points": 4,
+     "diff": -13,
+     "us": false
+    },
+    {
+     "pos": 8,
      "team": "Le Cannet Cote D'azur Basket",
      "played": 4,
      "won": 1,
@@ -902,23 +912,13 @@
      "us": false
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "US Cagnes sur Mer",
      "played": 4,
      "won": 0,
      "lost": 4,
      "points": 4,
      "diff": -151,
-     "us": false
-    },
-    {
-     "pos": 9,
-     "team": "US Grassoise",
-     "played": 2,
-     "won": 1,
-     "lost": 1,
-     "points": 3,
-     "diff": 15,
      "us": false
     },
     {
