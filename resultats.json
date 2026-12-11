@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:25:46+00:00",
+ "updated": "2026-12-11T23:32:27+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -883,6 +883,16 @@
     },
     {
      "pos": 6,
+     "team": "Le Cannet Cote D'azur Basket",
+     "played": 5,
+     "won": 2,
+     "lost": 2,
+     "points": 6,
+     "diff": -59,
+     "us": false
+    },
+    {
+     "pos": 7,
      "team": "ES Villeneuve Loubet Basket",
      "played": 4,
      "won": 1,
@@ -892,33 +902,23 @@
      "us": false
     },
     {
-     "pos": 7,
+     "pos": 8,
+     "team": "US Cagnes sur Mer",
+     "played": 5,
+     "won": 0,
+     "lost": 5,
+     "points": 5,
+     "diff": -158,
+     "us": false
+    },
+    {
+     "pos": 9,
      "team": "US Grassoise",
      "played": 3,
      "won": 1,
      "lost": 2,
      "points": 4,
      "diff": -13,
-     "us": false
-    },
-    {
-     "pos": 8,
-     "team": "Le Cannet Cote D'azur Basket",
-     "played": 4,
-     "won": 1,
-     "lost": 2,
-     "points": 4,
-     "diff": -66,
-     "us": false
-    },
-    {
-     "pos": 9,
-     "team": "US Cagnes sur Mer",
-     "played": 4,
-     "won": 0,
-     "lost": 4,
-     "points": 4,
-     "diff": -151,
      "us": false
     },
     {
