@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:49:24+00:00",
+ "updated": "2026-12-13T06:26:42+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -135,24 +135,19 @@
    "cat": "U13",
    "competition": "Pré régional masculine U13 phase 2",
    "poule": "Poule B",
-   "rank": 3,
-   "points": 7,
-   "won": 2,
+   "rank": 2,
+   "points": 9,
+   "won": 3,
    "lost": 3,
    "last": {
-    "date": "2026-12-05T14:00:00",
-    "home": "CANSA Basket",
-    "away": "Ol. Antibes Basket Ama",
-    "cansaHome": true,
-    "scoreHome": 49,
-    "scoreAway": 50
-   },
-   "next": {
     "date": "2026-12-12T17:30:00",
     "home": "AS Monaco Basket",
     "away": "CANSA Basket",
-    "cansaHome": false
+    "cansaHome": false,
+    "scoreHome": 19,
+    "scoreAway": 86
    },
+   "next": null,
    "standings": [
     {
      "pos": 1,
@@ -166,6 +161,16 @@
     },
     {
      "pos": 2,
+     "team": "CANSA Basket",
+     "played": 6,
+     "won": 3,
+     "lost": 3,
+     "points": 9,
+     "diff": 103,
+     "us": true
+    },
+    {
+     "pos": 3,
      "team": "Olympique Carros Basket Ball",
      "played": 6,
      "won": 3,
@@ -175,23 +180,13 @@
      "us": false
     },
     {
-     "pos": 3,
-     "team": "CANSA Basket",
-     "played": 5,
-     "won": 2,
-     "lost": 3,
-     "points": 7,
-     "diff": 36,
-     "us": true
-    },
-    {
      "pos": 4,
      "team": "AS Monaco Basket",
-     "played": 5,
+     "played": 6,
      "won": 0,
-     "lost": 5,
-     "points": 5,
-     "diff": -226,
+     "lost": 6,
+     "points": 6,
+     "diff": -293,
      "us": false
     }
    ],
@@ -246,6 +241,8 @@
      "home": "AS Monaco Basket",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 19,
+     "scoreAway": 86,
      "day": 6
     }
    ]
