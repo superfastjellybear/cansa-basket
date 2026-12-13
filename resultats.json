@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:26:42+00:00",
+ "updated": "2026-12-13T23:48:50+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -379,21 +379,21 @@
    "cat": "U18",
    "competition": "Pré régionale masculine U18 phase 2",
    "poule": "Poule B",
-   "rank": 3,
-   "points": 6,
+   "rank": 4,
+   "points": 7,
    "won": 3,
-   "lost": 0,
+   "lost": 1,
    "last": {
-    "date": "2026-12-06T10:00:00",
-    "home": "CANSA Basket",
-    "away": "US Cagnes sur Mer",
-    "cansaHome": true,
-    "scoreHome": 67,
-    "scoreAway": 49
-   },
-   "next": {
     "date": "2026-12-13T13:00:00",
     "home": "Olympique Carros Basket Ball",
+    "away": "CANSA Basket",
+    "cansaHome": false,
+    "scoreHome": 70,
+    "scoreAway": 65
+   },
+   "next": {
+    "date": "2027-01-10T00:00:00",
+    "home": "Menton Basket Club",
     "away": "CANSA Basket",
     "cansaHome": false
    },
@@ -411,71 +411,71 @@
     {
      "pos": 2,
      "team": "Cavigal Nice Basket 06",
-     "played": 4,
-     "won": 3,
+     "played": 5,
+     "won": 4,
      "lost": 1,
-     "points": 7,
-     "diff": 93,
+     "points": 9,
+     "diff": 123,
      "us": false
     },
     {
      "pos": 3,
-     "team": "CANSA Basket",
-     "played": 3,
+     "team": "Olympique Carros Basket Ball",
+     "played": 5,
      "won": 3,
-     "lost": 0,
-     "points": 6,
-     "diff": 78,
-     "us": true
+     "lost": 2,
+     "points": 8,
+     "diff": 7,
+     "us": false
     },
     {
      "pos": 4,
-     "team": "Olympique Carros Basket Ball",
+     "team": "CANSA Basket",
      "played": 4,
-     "won": 2,
-     "lost": 2,
-     "points": 6,
-     "diff": 2,
-     "us": false
+     "won": 3,
+     "lost": 1,
+     "points": 7,
+     "diff": 73,
+     "us": true
     },
     {
      "pos": 5,
      "team": "Menton Basket Club",
-     "played": 4,
+     "played": 5,
      "won": 2,
-     "lost": 2,
-     "points": 6,
-     "diff": -37,
+     "lost": 3,
+     "points": 7,
+     "diff": -51,
      "us": false
     },
     {
      "pos": 6,
+     "team": "ES Villeneuve Loubet Basket",
+     "played": 4,
+     "won": 2,
+     "lost": 2,
+     "points": 6,
+     "diff": 11,
+     "us": false
+    },
+    {
+     "pos": 7,
+     "team": "US Cagnes sur Mer",
+     "played": 5,
+     "won": 0,
+     "lost": 5,
+     "points": 5,
+     "diff": -71,
+     "us": false
+    },
+    {
+     "pos": 8,
      "team": "Union Sportive Sophia Basket",
      "played": 5,
      "won": 0,
      "lost": 5,
      "points": 5,
      "diff": -209,
-     "us": false
-    },
-    {
-     "pos": 7,
-     "team": "ES Villeneuve Loubet Basket",
-     "played": 3,
-     "won": 1,
-     "lost": 2,
-     "points": 4,
-     "diff": -3,
-     "us": false
-    },
-    {
-     "pos": 8,
-     "team": "US Cagnes sur Mer",
-     "played": 4,
-     "won": 0,
-     "lost": 4,
-     "points": 4,
-     "diff": -41,
      "us": false
     }
    ],
@@ -519,6 +519,8 @@
      "home": "Olympique Carros Basket Ball",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 70,
+     "scoreAway": 65,
      "day": 5
     },
     {
@@ -612,11 +614,11 @@
     {
      "pos": 1,
      "team": "Basket Club du Pays de Fayence",
-     "played": 6,
-     "won": 6,
+     "played": 7,
+     "won": 7,
      "lost": 0,
-     "points": 12,
-     "diff": 217,
+     "points": 14,
+     "diff": 232,
      "us": false
     },
     {
@@ -651,32 +653,32 @@
     },
     {
      "pos": 5,
-     "team": "Gse Metropolitains de Nice",
-     "played": 6,
+     "team": "SC Mouans Sartoux Basket Ball",
+     "played": 8,
      "won": 3,
-     "lost": 3,
-     "points": 9,
-     "diff": 35,
+     "lost": 5,
+     "points": 11,
+     "diff": -168,
      "us": false
     },
     {
      "pos": 6,
-     "team": "SC Mouans Sartoux Basket Ball",
+     "team": "Gse Metropolitains de Nice",
      "played": 7,
-     "won": 2,
-     "lost": 5,
-     "points": 9,
-     "diff": -181,
+     "won": 3,
+     "lost": 4,
+     "points": 10,
+     "diff": 20,
      "us": false
     },
     {
      "pos": 7,
      "team": "Union Sportive Sophia Basket",
-     "played": 7,
+     "played": 8,
      "won": 1,
-     "lost": 6,
-     "points": 8,
-     "diff": -106,
+     "lost": 7,
+     "points": 9,
+     "diff": -119,
      "us": false
     },
     {
