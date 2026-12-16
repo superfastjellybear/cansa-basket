@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:57:35+00:00",
+ "updated": "2026-12-16T17:15:10+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -835,11 +835,11 @@
     {
      "pos": 1,
      "team": "Cavigal Nice Basket 06",
-     "played": 5,
-     "won": 5,
+     "played": 6,
+     "won": 6,
      "lost": 0,
-     "points": 10,
-     "diff": 150,
+     "points": 12,
+     "diff": 193,
      "us": false
     },
     {
@@ -925,11 +925,11 @@
     {
      "pos": 10,
      "team": "Olympique Carros Basket Ball",
-     "played": 2,
+     "played": 3,
      "won": 0,
-     "lost": 2,
-     "points": 2,
-     "diff": -59,
+     "lost": 3,
+     "points": 3,
+     "diff": -102,
      "us": false
     }
    ],
