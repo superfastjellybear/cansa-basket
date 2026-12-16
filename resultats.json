@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:48:50+00:00",
+ "updated": "2026-12-16T05:57:35+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -592,21 +592,21 @@
    "cat": "Séniors",
    "competition": "Départementale masculine seniors - Division 3",
    "poule": "Poule C",
-   "rank": 4,
-   "points": 12,
+   "rank": 2,
+   "points": 13,
    "won": 5,
-   "lost": 2,
+   "lost": 3,
    "last": {
-    "date": "2026-12-07T21:00:00",
-    "home": "CANSA Basket",
-    "away": "Union Sportive Sophia Basket",
-    "cansaHome": true,
-    "scoreHome": 54,
-    "scoreAway": 52
-   },
-   "next": {
     "date": "2026-12-15T21:00:00",
     "home": "Etoile Saint Barthelemy Nice Basket",
+    "away": "CANSA Basket",
+    "cansaHome": false,
+    "scoreHome": 77,
+    "scoreAway": 56
+   },
+   "next": {
+    "date": "2027-01-10T10:00:00",
+    "home": "SC Mouans Sartoux Basket Ball",
     "away": "CANSA Basket",
     "cansaHome": false
    },
@@ -623,13 +623,13 @@
     },
     {
      "pos": 2,
-     "team": "US Grassoise",
-     "played": 7,
+     "team": "CANSA Basket",
+     "played": 8,
      "won": 5,
-     "lost": 2,
-     "points": 12,
-     "diff": 123,
-     "us": false
+     "lost": 3,
+     "points": 13,
+     "diff": -16,
+     "us": true
     },
     {
      "pos": 3,
@@ -643,13 +643,13 @@
     },
     {
      "pos": 4,
-     "team": "CANSA Basket",
+     "team": "US Grassoise",
      "played": 7,
      "won": 5,
      "lost": 2,
      "points": 12,
-     "diff": 5,
-     "us": true
+     "diff": 123,
+     "us": false
     },
     {
      "pos": 5,
@@ -684,11 +684,11 @@
     {
      "pos": 8,
      "team": "Etoile Saint Barthelemy Nice Basket",
-     "played": 7,
-     "won": 0,
+     "played": 8,
+     "won": 1,
      "lost": 7,
-     "points": 7,
-     "diff": -193,
+     "points": 9,
+     "diff": -172,
      "us": false
     }
    ],
@@ -761,6 +761,8 @@
      "home": "Etoile Saint Barthelemy Nice Basket",
      "away": "CANSA Basket",
      "cansaHome": false,
+     "scoreHome": 77,
+     "scoreAway": 56,
      "day": 8
     },
     {
