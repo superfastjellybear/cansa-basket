@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:15:10+00:00",
+ "updated": "2026-12-18T05:24:46+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -592,7 +592,7 @@
    "cat": "Séniors",
    "competition": "Départementale masculine seniors - Division 3",
    "poule": "Poule C",
-   "rank": 2,
+   "rank": 3,
    "points": 13,
    "won": 5,
    "lost": 3,
@@ -623,6 +623,16 @@
     },
     {
      "pos": 2,
+     "team": "Ol. Antibes Basket Ama",
+     "played": 8,
+     "won": 6,
+     "lost": 2,
+     "points": 14,
+     "diff": 110,
+     "us": false
+    },
+    {
+     "pos": 3,
      "team": "CANSA Basket",
      "played": 8,
      "won": 5,
@@ -630,16 +640,6 @@
      "points": 13,
      "diff": -16,
      "us": true
-    },
-    {
-     "pos": 3,
-     "team": "Ol. Antibes Basket Ama",
-     "played": 7,
-     "won": 5,
-     "lost": 2,
-     "points": 12,
-     "diff": 100,
-     "us": false
     },
     {
      "pos": 4,
@@ -653,22 +653,22 @@
     },
     {
      "pos": 5,
+     "team": "Gse Metropolitains de Nice",
+     "played": 8,
+     "won": 3,
+     "lost": 5,
+     "points": 11,
+     "diff": 10,
+     "us": false
+    },
+    {
+     "pos": 6,
      "team": "SC Mouans Sartoux Basket Ball",
      "played": 8,
      "won": 3,
      "lost": 5,
      "points": 11,
      "diff": -168,
-     "us": false
-    },
-    {
-     "pos": 6,
-     "team": "Gse Metropolitains de Nice",
-     "played": 7,
-     "won": 3,
-     "lost": 4,
-     "points": 10,
-     "diff": 20,
      "us": false
     },
     {
@@ -826,9 +826,9 @@
     "scoreAway": 42
    },
    "next": {
-    "date": "2026-12-17T21:00:00",
+    "date": "2027-01-14T21:00:00",
     "home": "CANSA Basket",
-    "away": "Union Sportive Armenienne",
+    "away": "US Grassoise",
     "cansaHome": true
    },
    "standings": [
