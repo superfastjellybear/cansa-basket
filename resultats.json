@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T14:05:52+00:00",
+ "updated": "2026-12-20T14:33:42+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
   {
    "cat": "U11",
-   "competition": "Départementale masculine U11 - 2 phase 2",
+   "competition": "Départementale masculine U11 - Division 3 bra",
    "poule": "Poule C",
    "rank": 5,
    "points": 5,
@@ -83,6 +83,33 @@
     }
    ],
    "matches": [
+    {
+     "date": "2026-10-04T10:00:00",
+     "home": "CANSA Basket",
+     "away": "SC Mouans Sartoux Basket Ball",
+     "cansaHome": true,
+     "scoreHome": 31,
+     "scoreAway": 21,
+     "day": 1
+    },
+    {
+     "date": "2026-10-10T11:30:00",
+     "home": "Vence Basket Club",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "scoreHome": 8,
+     "scoreAway": 51,
+     "day": 2
+    },
+    {
+     "date": "2026-10-17T14:00:00",
+     "home": "CANSA Basket",
+     "away": "AC Golfe Juan Vallauris",
+     "cansaHome": true,
+     "scoreHome": 37,
+     "scoreAway": 28,
+     "day": 3
+    },
     {
      "date": "2026-11-07T11:00:00",
      "home": "Vence Basket Club",
