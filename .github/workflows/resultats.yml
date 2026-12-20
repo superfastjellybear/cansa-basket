@@ -33,7 +33,7 @@ jobs:
           python-version: "3.12"
 
       - name: Installer la bibliotheque FFBB
-        run: pip install "git+https://github.com/nickdesi/FFBBApiClientV3@034305d9edeafa49aea6e89a704bc1e5b4fe5a90"
+        run: pip install "git+https://github.com/nickdesi/FFBBApiClientV3@e8d2b86292eb0b5686322445bab3e0c2485a81b0"
 
       - name: Preparer la branche donnees
         run: |
