@@ -1,27 +1,22 @@
 {
- "updated": "2026-12-18T12:46:52+00:00",
+ "updated": "2026-12-20T00:59:00+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
   {
    "cat": "U11",
-   "competition": "Départementale masculine U11 - 2 phase 2",
+   "competition": "Départementale masculine U11 - Division 3 bra",
    "poule": "Poule C",
    "rank": null,
    "points": null,
    "won": null,
    "lost": null,
    "last": null,
-   "next": {
-    "date": "2026-12-19T14:00:00",
-    "home": "CANSA Basket",
-    "away": "Cannes Basket Olympique",
-    "cansaHome": true
-   },
+   "next": null,
    "standings": [
     {
      "pos": 1,
-     "team": "AS Monaco Basket",
+     "team": "AC Golfe Juan Vallauris",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -31,7 +26,7 @@
     },
     {
      "pos": 2,
-     "team": "US Grassoise",
+     "team": "Vence Basket Club",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -41,7 +36,7 @@
     },
     {
      "pos": 3,
-     "team": "Vence Basket Club",
+     "team": "SC Mouans Sartoux Basket Ball",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -58,37 +53,9 @@
      "points": 0,
      "diff": 0,
      "us": false
-    },
-    {
-     "pos": 5,
-     "team": "Cannes Basket Olympique",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
-     "us": false
-    },
-    {
-     "pos": 6,
-     "team": "",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
-     "us": false
     }
    ],
-   "matches": [
-    {
-     "date": "2026-12-19T14:00:00",
-     "home": "CANSA Basket",
-     "away": "Cannes Basket Olympique",
-     "cansaHome": true,
-     "day": 5
-    }
-   ]
+   "matches": []
   },
   {
    "cat": "U13",
@@ -163,23 +130,18 @@
   },
   {
    "cat": "U15",
-   "competition": "Départementale Masculine U15-2 Phase 2",
-   "poule": "Poule C",
+   "competition": "Phase 1 - Départementale masculine U15 - 2",
+   "poule": "Poule A",
    "rank": null,
    "points": null,
    "won": null,
    "lost": null,
    "last": null,
-   "next": {
-    "date": "2026-12-19T15:45:00",
-    "home": "CANSA Basket",
-    "away": "Saint Martin Basket Club",
-    "cansaHome": true
-   },
+   "next": null,
    "standings": [
     {
      "pos": 1,
-     "team": "Trinite Sports Paillon",
+     "team": "US Grassoise",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -189,7 +151,7 @@
     },
     {
      "pos": 2,
-     "team": "Etoile Saint Barthelemy Nice Basket",
+     "team": "Le Cannet Cote D'azur Basket",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -199,16 +161,6 @@
     },
     {
      "pos": 3,
-     "team": "SPCOC Basket",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
-     "us": false
-    },
-    {
-     "pos": 4,
      "team": "CANSA Basket",
      "played": 0,
      "won": 0,
@@ -218,18 +170,8 @@
      "us": false
     },
     {
-     "pos": 5,
-     "team": "Saint Martin Basket Club",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
-     "us": false
-    },
-    {
-     "pos": 6,
-     "team": "",
+     "pos": 4,
+     "team": "Basket Club du Pays de Fayence",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -238,15 +180,7 @@
      "us": false
     }
    ],
-   "matches": [
-    {
-     "date": "2026-12-19T15:45:00",
-     "home": "CANSA Basket",
-     "away": "Saint Martin Basket Club",
-     "cansaHome": true,
-     "day": 5
-    }
-   ]
+   "matches": []
   },
   {
    "cat": "U18",
