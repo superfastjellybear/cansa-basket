@@ -13,7 +13,7 @@
   "engagement Pré régional masculine U13 phase 2  | cat U13 | equipe 1 | poule 200000003066684",
   "engagement Pré régionale masculine U18 phase 2  | cat U18 | equipe 1 | poule 200000003066747",
   "engagement Départementale masculine U11 - 2 phase 2 | cat U11 | equipe 1 | poule 200000003066753",
-  "  pipeline KO 200000003061356 RuntimeError <asyncio.locks.Event object at 0x7f8296ab0950 [unset]> is bound to a different event loop",
+  "  pipeline KO 200000003061356 RuntimeError <asyncio.locks.Event object at 0x7ff27fa7a120 [unset]> is bound to a different event loop",
   "  poule 200000003061356 source sdk rencontres 0 classement 0",
   "  -> Séniors rang None matchs 0 dernier False prochain False",
   "  poule 200000003061805 source pipeline rencontres 6 classement 4",
@@ -32,9 +32,9 @@
   "  poule 200000003066684 source pipeline rencontres 6 classement 4",
   "  -> U13 rang 1 matchs 4 dernier True prochain False",
   "  poule 200000003066747 source pipeline rencontres 56 classement 8",
-  "  -> U18 rang 4 matchs 14 dernier True prochain True",
+  "  -> U18 rang 4 matchs 15 dernier True prochain True",
   "  poule 200000003066753 source pipeline rencontres 11 classement 6",
   "  -> U11 rang 5 matchs 7 dernier True prochain False",
-  "Aucun changement"
+  "resultats.json mis a jour, 6 equipes"
  ]
 }
