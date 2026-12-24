@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:22:52+00:00",
+ "updated": "2026-12-24T08:53:03+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -155,9 +155,9 @@
   },
   {
    "cat": "U13",
-   "competition": "Pré Régionale masculine U13",
+   "competition": "Phase 1 - Départementale masculine U13 - 2",
    "poule": "Poule A",
-   "rank": 6,
+   "rank": 2,
    "points": 0,
    "won": 0,
    "lost": 0,
@@ -181,17 +181,17 @@
     },
     {
      "pos": 2,
-     "team": "Le Cannet Cote D'azur Basket",
+     "team": "CANSA Basket",
      "played": 0,
      "won": 0,
      "lost": 0,
      "points": 0,
      "diff": 0,
-     "us": false
+     "us": true
     },
     {
      "pos": 3,
-     "team": "Ol. Antibes Basket Ama",
+     "team": "Mandelieu la Napoule Basket Avenir",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -201,33 +201,13 @@
     },
     {
      "pos": 4,
-     "team": "AC Golfe Juan Vallauris",
+     "team": "Basket Club du Pays de Fayence",
      "played": 0,
      "won": 0,
      "lost": 0,
      "points": 0,
      "diff": 0,
      "us": false
-    },
-    {
-     "pos": 5,
-     "team": "Stade Laurentin Basket",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
-     "us": false
-    },
-    {
-     "pos": 6,
-     "team": "CANSA Basket",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
-     "us": true
     }
    ],
    "matches": [
