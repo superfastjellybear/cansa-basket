@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:53:03+00:00",
+ "updated": "2026-12-24T17:16:22+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -157,11 +157,18 @@
    "cat": "U13",
    "competition": "Phase 1 - Départementale masculine U13 - 2",
    "poule": "Poule A",
-   "rank": 2,
-   "points": 0,
-   "won": 0,
+   "rank": 1,
+   "points": 6,
+   "won": 3,
    "lost": 0,
-   "last": null,
+   "last": {
+    "date": "2026-10-17T16:00:00",
+    "home": "CANSA Basket",
+    "away": "US Grassoise",
+    "cansaHome": true,
+    "scoreHome": 75,
+    "scoreAway": 41
+   },
    "next": {
     "date": "2027-01-09T15:45:00",
     "home": "CANSA Basket",
@@ -171,46 +178,73 @@
    "standings": [
     {
      "pos": 1,
-     "team": "US Grassoise",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
-     "us": false
-    },
-    {
-     "pos": 2,
      "team": "CANSA Basket",
-     "played": 0,
-     "won": 0,
+     "played": 3,
+     "won": 3,
      "lost": 0,
-     "points": 0,
-     "diff": 0,
+     "points": 6,
+     "diff": 112,
      "us": true
     },
     {
+     "pos": 2,
+     "team": "Basket Club du Pays de Fayence",
+     "played": 3,
+     "won": 2,
+     "lost": 1,
+     "points": 5,
+     "diff": 17,
+     "us": false
+    },
+    {
      "pos": 3,
-     "team": "Mandelieu la Napoule Basket Avenir",
-     "played": 0,
-     "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
+     "team": "US Grassoise",
+     "played": 3,
+     "won": 1,
+     "lost": 2,
+     "points": 4,
+     "diff": -14,
      "us": false
     },
     {
      "pos": 4,
-     "team": "Basket Club du Pays de Fayence",
-     "played": 0,
+     "team": "Mandelieu la Napoule Basket Avenir",
+     "played": 3,
      "won": 0,
-     "lost": 0,
-     "points": 0,
-     "diff": 0,
+     "lost": 3,
+     "points": 3,
+     "diff": -115,
      "us": false
     }
    ],
    "matches": [
+    {
+     "date": "2026-10-03T14:00:00",
+     "home": "CANSA Basket",
+     "away": "Basket Club du Pays de Fayence",
+     "cansaHome": true,
+     "scoreHome": 82,
+     "scoreAway": 47,
+     "day": 1
+    },
+    {
+     "date": "2026-10-10T16:30:00",
+     "home": "Mandelieu la Napoule Basket Avenir",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "scoreHome": 11,
+     "scoreAway": 54,
+     "day": 2
+    },
+    {
+     "date": "2026-10-17T16:00:00",
+     "home": "CANSA Basket",
+     "away": "US Grassoise",
+     "cansaHome": true,
+     "scoreHome": 75,
+     "scoreAway": 41,
+     "day": 3
+    },
     {
      "date": "2027-01-09T15:45:00",
      "home": "CANSA Basket",
