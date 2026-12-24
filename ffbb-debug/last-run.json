@@ -16,7 +16,7 @@
   "engagement Départementale masculine U15 - 1 | cat U15 | equipe 1 | poule 200000003071602",
   "engagement Pré Régionale masculine U13 | cat U13 | equipe 1 | poule 200000003071606",
   "engagement Départementale masculine U11 - Division 2 | cat U11 | equipe 1 | poule 200000003072200",
-  "  pipeline KO 200000003061356 RuntimeError <asyncio.locks.Event object at 0x7f11ead737a0 [unset]> is bound to a different event loop",
+  "  pipeline KO 200000003061356 RuntimeError <asyncio.locks.Event object at 0x7f490084faa0 [unset]> is bound to a different event loop",
   "  poule 200000003061356 source sdk rencontres 0 classement 0",
   "  -> Séniors rang None matchs 0 dernier False prochain False",
   "  poule 200000003061805 source pipeline rencontres 6 classement 4",
@@ -28,7 +28,7 @@
   "  -> U15 rang 4 matchs 3 dernier True prochain False",
   "  poule 200000003061864 source pipeline rencontres 6 classement 4",
   "  -> U13 rang 1 matchs 3 dernier True prochain False",
-  "  poule 200000003066566 source pipeline rencontres 3 classement 10",
+  "  poule 200000003066566 source pipeline rencontres 2 classement 10",
   "  classement degrade pour Loisirs -> on garde l'ancien",
   "  -> Loisirs rang 6 matchs 1 dernier False prochain False",
   "  poule 200000003066652 source pipeline rencontres 6 classement 6",
@@ -39,12 +39,12 @@
   "  -> U18 rang 4 matchs 15 dernier True prochain True",
   "  poule 200000003066753 source pipeline rencontres 10 classement 6",
   "  -> U11 rang 5 matchs 9 dernier True prochain False",
-  "  poule 200000003071602 source pipeline rencontres 0 classement 6",
-  "  -> U15 rang 6 matchs 0 dernier False prochain False",
-  "  poule 200000003071606 source pipeline rencontres 0 classement 6",
-  "  -> U13 rang 6 matchs 0 dernier False prochain False",
-  "  poule 200000003072200 source pipeline rencontres 0 classement 6",
-  "  -> U11 rang 5 matchs 0 dernier False prochain False",
-  "Aucun changement"
+  "  poule 200000003071602 source pipeline rencontres 30 classement 6",
+  "  -> U15 rang 6 matchs 10 dernier False prochain True",
+  "  poule 200000003071606 source pipeline rencontres 30 classement 6",
+  "  -> U13 rang 6 matchs 10 dernier False prochain True",
+  "  poule 200000003072200 source pipeline rencontres 30 classement 6",
+  "  -> U11 rang 5 matchs 10 dernier False prochain True",
+  "resultats.json mis a jour, 6 equipes"
  ]
 }

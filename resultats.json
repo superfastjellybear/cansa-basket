@@ -1,79 +1,77 @@
 {
- "updated": "2026-12-23T02:21:31+00:00",
+ "updated": "2026-12-24T00:22:52+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
   {
    "cat": "U11",
-   "competition": "Départementale masculine U11 - Division 3 bra",
-   "poule": "Poule C",
+   "competition": "Départementale masculine U11 - Division 2",
+   "poule": "Poule B",
    "rank": 5,
-   "points": 5,
-   "won": 1,
-   "lost": 3,
-   "last": {
-    "date": "2026-12-19T14:00:00",
+   "points": 0,
+   "won": 0,
+   "lost": 0,
+   "last": null,
+   "next": {
+    "date": "2027-01-09T14:00:00",
     "home": "CANSA Basket",
-    "away": "Cannes Basket Olympique",
-    "cansaHome": true,
-    "scoreHome": 20,
-    "scoreAway": 0
+    "away": "Cavigal Nice Basket 06",
+    "cansaHome": true
    },
-   "next": null,
    "standings": [
     {
      "pos": 1,
-     "team": "Vence Basket Club",
-     "played": 4,
-     "won": 4,
+     "team": "AS Monaco Basket",
+     "played": 0,
+     "won": 0,
      "lost": 0,
-     "points": 8,
-     "diff": 57,
+     "points": 0,
+     "diff": 0,
      "us": false
     },
     {
      "pos": 2,
-     "team": "AS Monaco Basket",
-     "played": 4,
-     "won": 2,
-     "lost": 2,
-     "points": 6,
-     "diff": 8,
+     "team": "US Grassoise",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
      "us": false
     },
     {
      "pos": 3,
-     "team": "Cannes Basket Olympique",
-     "played": 4,
-     "won": 2,
-     "lost": 2,
-     "points": 6,
-     "diff": -14,
+     "team": "Le Cannet Cote D'azur Basket",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
      "us": false
     },
     {
      "pos": 4,
-     "team": "US Grassoise",
-     "played": 4,
-     "won": 1,
-     "lost": 3,
-     "points": 5,
-     "diff": -24,
+     "team": "Saint Martin Basket Club",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
      "us": false
     },
     {
      "pos": 5,
      "team": "CANSA Basket",
-     "played": 4,
-     "won": 1,
-     "lost": 3,
-     "points": 5,
-     "diff": -27,
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
      "us": true
     },
     {
      "pos": 6,
-     "team": "",
+     "team": "Cavigal Nice Basket 06",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -84,120 +82,115 @@
    ],
    "matches": [
     {
-     "date": "2026-10-04T10:00:00",
+     "date": "2027-01-09T14:00:00",
      "home": "CANSA Basket",
-     "away": "SC Mouans Sartoux Basket Ball",
+     "away": "Cavigal Nice Basket 06",
      "cansaHome": true,
-     "scoreHome": 31,
-     "scoreAway": 21,
      "day": 1
     },
     {
-     "date": "2026-10-10T11:30:00",
-     "home": "Vence Basket Club",
+     "date": "2027-01-16T00:00:00",
+     "home": "AS Monaco Basket",
      "away": "CANSA Basket",
      "cansaHome": false,
-     "scoreHome": 8,
-     "scoreAway": 51,
      "day": 2
     },
     {
-     "date": "2026-10-17T14:00:00",
+     "date": "2027-01-23T00:00:00",
+     "home": "Saint Martin Basket Club",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 3
+    },
+    {
+     "date": "2027-01-30T14:00:00",
      "home": "CANSA Basket",
-     "away": "AC Golfe Juan Vallauris",
+     "away": "US Grassoise",
      "cansaHome": true,
-     "scoreHome": 37,
-     "scoreAway": 28,
-     "day": 3
-    },
-    {
-     "date": "2026-11-07T11:00:00",
-     "home": "Vence Basket Club",
-     "away": "CANSA Basket",
-     "cansaHome": false,
-     "scoreHome": 42,
-     "scoreAway": 20,
-     "day": 1
-    },
-    {
-     "date": "2026-11-28T12:30:00",
-     "home": "US Grassoise 2",
-     "away": "CANSA Basket",
-     "cansaHome": false,
-     "scoreHome": 29,
-     "scoreAway": 28,
-     "day": 3
-    },
-    {
-     "date": "2026-12-05T12:30:00",
-     "home": "AS Monaco Basket 2",
-     "away": "CANSA Basket",
-     "cansaHome": false,
-     "scoreHome": 45,
-     "scoreAway": 21,
      "day": 4
     },
     {
-     "date": "2026-12-19T14:00:00",
-     "home": "CANSA Basket",
-     "away": "Cannes Basket Olympique",
-     "cansaHome": true,
-     "scoreHome": 20,
-     "scoreAway": 0,
+     "date": "2027-02-13T00:00:00",
+     "home": "Le Cannet Cote D'azur Basket",
+     "away": "CANSA Basket",
+     "cansaHome": false,
      "day": 5
+    },
+    {
+     "date": "2027-03-13T00:00:00",
+     "home": "Cavigal Nice Basket 06",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 6
+    },
+    {
+     "date": "2027-03-20T14:00:00",
+     "home": "CANSA Basket",
+     "away": "AS Monaco Basket",
+     "cansaHome": true,
+     "day": 7
+    },
+    {
+     "date": "2027-03-27T14:00:00",
+     "home": "CANSA Basket",
+     "away": "Saint Martin Basket Club",
+     "cansaHome": true,
+     "day": 8
+    },
+    {
+     "date": "2027-04-03T00:00:00",
+     "home": "US Grassoise",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 9
+    },
+    {
+     "date": "2027-04-10T14:00:00",
+     "home": "CANSA Basket",
+     "away": "Le Cannet Cote D'azur Basket",
+     "cansaHome": true,
+     "day": 10
     }
    ]
   },
   {
    "cat": "U13",
-   "competition": "Pré régional masculine U13 phase 2",
-   "poule": "Poule B",
-   "rank": 1,
-   "points": 7,
-   "won": 3,
-   "lost": 1,
-   "last": {
-    "date": "2026-12-12T17:30:00",
-    "home": "AS Monaco Basket",
-    "away": "CANSA Basket",
-    "cansaHome": false,
-    "scoreHome": 19,
-    "scoreAway": 86
+   "competition": "Pré Régionale masculine U13",
+   "poule": "Poule A",
+   "rank": 6,
+   "points": 0,
+   "won": 0,
+   "lost": 0,
+   "last": null,
+   "next": {
+    "date": "2027-01-09T15:45:00",
+    "home": "CANSA Basket",
+    "away": "US Grassoise",
+    "cansaHome": true
    },
-   "next": null,
    "standings": [
     {
      "pos": 1,
-     "team": "CANSA Basket",
-     "played": 4,
-     "won": 3,
-     "lost": 1,
-     "points": 7,
-     "diff": 141,
-     "us": true
+     "team": "US Grassoise",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
+     "us": false
     },
     {
      "pos": 2,
-     "team": "Olympique Carros Basket Ball",
-     "played": 4,
-     "won": 3,
-     "lost": 1,
-     "points": 7,
-     "diff": 46,
+     "team": "Le Cannet Cote D'azur Basket",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
      "us": false
     },
     {
      "pos": 3,
-     "team": "AS Monaco Basket",
-     "played": 4,
-     "won": 0,
-     "lost": 4,
-     "points": 4,
-     "diff": -187,
-     "us": false
-    },
-    {
-     "pos": 4,
      "team": "Ol. Antibes Basket Ama",
      "played": 0,
      "won": 0,
@@ -205,108 +198,20 @@
      "points": 0,
      "diff": 0,
      "us": false
-    }
-   ],
-   "matches": [
-    {
-     "date": "2026-11-07T13:00:00",
-     "home": "Olympique Carros Basket Ball",
-     "away": "CANSA Basket",
-     "cansaHome": false,
-     "scoreHome": 58,
-     "scoreAway": 48,
-     "day": 1
-    },
-    {
-     "date": "2026-11-21T14:00:00",
-     "home": "AS Monaco Basket",
-     "away": "CANSA Basket",
-     "cansaHome": false,
-     "scoreHome": 34,
-     "scoreAway": 90,
-     "day": 3
-    },
-    {
-     "date": "2026-11-28T15:45:00",
-     "home": "CANSA Basket",
-     "away": "Olympique Carros Basket Ball",
-     "cansaHome": true,
-     "scoreHome": 74,
-     "scoreAway": 46,
-     "day": 4
-    },
-    {
-     "date": "2026-12-12T17:30:00",
-     "home": "AS Monaco Basket",
-     "away": "CANSA Basket",
-     "cansaHome": false,
-     "scoreHome": 19,
-     "scoreAway": 86,
-     "day": 6
-    }
-   ]
-  },
-  {
-   "cat": "U15",
-   "competition": "Départementale Masculine U15-2 Phase 2",
-   "poule": "Poule C",
-   "rank": 2,
-   "points": 5,
-   "won": 2,
-   "lost": 1,
-   "last": {
-    "date": "2026-12-19T15:45:00",
-    "home": "CANSA Basket",
-    "away": "Saint Martin Basket Club",
-    "cansaHome": true,
-    "scoreHome": 73,
-    "scoreAway": 56
-   },
-   "next": null,
-   "standings": [
-    {
-     "pos": 1,
-     "team": "Etoile Saint Barthelemy Nice Basket",
-     "played": 3,
-     "won": 2,
-     "lost": 1,
-     "points": 5,
-     "diff": 41,
-     "us": false
-    },
-    {
-     "pos": 2,
-     "team": "CANSA Basket",
-     "played": 3,
-     "won": 2,
-     "lost": 1,
-     "points": 5,
-     "diff": 38,
-     "us": true
-    },
-    {
-     "pos": 3,
-     "team": "Trinite Sports Paillon",
-     "played": 3,
-     "won": 2,
-     "lost": 1,
-     "points": 5,
-     "diff": -28,
-     "us": false
     },
     {
      "pos": 4,
-     "team": "Saint Martin Basket Club",
-     "played": 3,
+     "team": "AC Golfe Juan Vallauris",
+     "played": 0,
      "won": 0,
-     "lost": 3,
-     "points": 3,
-     "diff": -51,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
      "us": false
     },
     {
      "pos": 5,
-     "team": "SPCOC Basket",
+     "team": "Stade Laurentin Basket",
      "played": 0,
      "won": 0,
      "lost": 0,
@@ -316,42 +221,235 @@
     },
     {
      "pos": 6,
-     "team": "",
+     "team": "CANSA Basket",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
+     "us": true
+    }
+   ],
+   "matches": [
+    {
+     "date": "2027-01-09T15:45:00",
+     "home": "CANSA Basket",
+     "away": "US Grassoise",
+     "cansaHome": true,
+     "day": 1
+    },
+    {
+     "date": "2027-01-16T16:45:00",
+     "home": "CANSA Basket",
+     "away": "Ol. Antibes Basket Ama",
+     "cansaHome": true,
+     "day": 2
+    },
+    {
+     "date": "2027-01-23T00:00:00",
+     "home": "Le Cannet Cote D'azur Basket",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 3
+    },
+    {
+     "date": "2027-01-30T15:45:00",
+     "home": "CANSA Basket",
+     "away": "Stade Laurentin Basket",
+     "cansaHome": true,
+     "day": 4
+    },
+    {
+     "date": "2027-02-13T00:00:00",
+     "home": "AC Golfe Juan Vallauris",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 5
+    },
+    {
+     "date": "2027-03-13T00:00:00",
+     "home": "US Grassoise",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 6
+    },
+    {
+     "date": "2027-03-20T11:45:00",
+     "home": "Ol. Antibes Basket Ama",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 7
+    },
+    {
+     "date": "2027-03-27T15:45:00",
+     "home": "CANSA Basket",
+     "away": "Le Cannet Cote D'azur Basket",
+     "cansaHome": true,
+     "day": 8
+    },
+    {
+     "date": "2027-04-03T00:00:00",
+     "home": "Stade Laurentin Basket",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 9
+    },
+    {
+     "date": "2027-04-10T15:45:00",
+     "home": "CANSA Basket",
+     "away": "AC Golfe Juan Vallauris",
+     "cansaHome": true,
+     "day": 10
+    }
+   ]
+  },
+  {
+   "cat": "U15",
+   "competition": "Départementale masculine U15 - 1",
+   "poule": "Poule B",
+   "rank": 6,
+   "points": 0,
+   "won": 0,
+   "lost": 0,
+   "last": null,
+   "next": {
+    "date": "2027-01-09T17:00:00",
+    "home": "Menton Basket Club",
+    "away": "CANSA Basket",
+    "cansaHome": false
+   },
+   "standings": [
+    {
+     "pos": 1,
+     "team": "Basket Club des Baous",
      "played": 0,
      "won": 0,
      "lost": 0,
      "points": 0,
      "diff": 0,
      "us": false
+    },
+    {
+     "pos": 2,
+     "team": "US Grassoise",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
+     "us": false
+    },
+    {
+     "pos": 3,
+     "team": "Stade Laurentin Basket",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
+     "us": false
+    },
+    {
+     "pos": 4,
+     "team": "Menton Basket Club",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
+     "us": false
+    },
+    {
+     "pos": 5,
+     "team": "Trinite Sports Paillon",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
+     "us": false
+    },
+    {
+     "pos": 6,
+     "team": "CANSA Basket",
+     "played": 0,
+     "won": 0,
+     "lost": 0,
+     "points": 0,
+     "diff": 0,
+     "us": true
     }
    ],
    "matches": [
     {
-     "date": "2026-11-28T14:00:00",
+     "date": "2027-01-09T17:00:00",
+     "home": "Menton Basket Club",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 1
+    },
+    {
+     "date": "2027-01-16T18:45:00",
      "home": "CANSA Basket",
-     "away": "Etoile Saint Barthelemy Nice Basket",
+     "away": "Stade Laurentin Basket",
      "cansaHome": true,
-     "scoreHome": 33,
-     "scoreAway": 66,
+     "day": 2
+    },
+    {
+     "date": "2027-01-23T00:00:00",
+     "home": "Basket Club des Baous",
+     "away": "CANSA Basket",
+     "cansaHome": false,
      "day": 3
     },
     {
-     "date": "2026-12-05T11:30:00",
-     "home": "Trinite Sports Paillon",
-     "away": "CANSA Basket",
-     "cansaHome": false,
-     "scoreHome": 41,
-     "scoreAway": 95,
+     "date": "2027-01-30T18:00:00",
+     "home": "CANSA Basket",
+     "away": "Trinite Sports Paillon",
+     "cansaHome": true,
      "day": 4
     },
     {
-     "date": "2026-12-19T15:45:00",
-     "home": "CANSA Basket",
-     "away": "Saint Martin Basket Club",
-     "cansaHome": true,
-     "scoreHome": 73,
-     "scoreAway": 56,
+     "date": "2027-02-13T00:00:00",
+     "home": "US Grassoise",
+     "away": "CANSA Basket",
+     "cansaHome": false,
      "day": 5
+    },
+    {
+     "date": "2027-03-14T10:00:00",
+     "home": "CANSA Basket",
+     "away": "Menton Basket Club",
+     "cansaHome": true,
+     "day": 6
+    },
+    {
+     "date": "2027-03-20T00:00:00",
+     "home": "Stade Laurentin Basket",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 7
+    },
+    {
+     "date": "2027-03-27T18:00:00",
+     "home": "CANSA Basket",
+     "away": "Basket Club des Baous",
+     "cansaHome": true,
+     "day": 8
+    },
+    {
+     "date": "2027-04-03T00:00:00",
+     "home": "Trinite Sports Paillon",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 9
+    },
+    {
+     "date": "2027-04-10T18:00:00",
+     "home": "CANSA Basket",
+     "away": "US Grassoise",
+     "cansaHome": true,
+     "day": 10
     }
    ]
   },
