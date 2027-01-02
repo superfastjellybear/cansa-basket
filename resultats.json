@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:16:22+00:00",
+ "updated": "2027-01-02T06:17:32+00:00",
  "source": "FFBB",
  "clubUrl": "https://competitions.ffbb.com/ligues/sud/comites/0006/clubs/sud0006049",
  "teams": [
@@ -96,6 +96,13 @@
      "day": 2
     },
     {
+     "date": "2027-01-16T00:00:00",
+     "home": "AS Monaco Basket 3",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 2
+    },
+    {
      "date": "2027-01-23T00:00:00",
      "home": "Saint Martin Basket Club",
      "away": "CANSA Basket",
@@ -110,8 +117,22 @@
      "day": 4
     },
     {
+     "date": "2027-01-30T14:00:00",
+     "home": "CANSA Basket",
+     "away": "US Grassoise 2",
+     "cansaHome": true,
+     "day": 4
+    },
+    {
      "date": "2027-02-13T00:00:00",
      "home": "Le Cannet Cote D'azur Basket",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 5
+    },
+    {
+     "date": "2027-02-13T00:00:00",
+     "home": "Le Cannet Cote D'azur Basket 2",
      "away": "CANSA Basket",
      "cansaHome": false,
      "day": 5
@@ -131,6 +152,13 @@
      "day": 7
     },
     {
+     "date": "2027-03-20T14:00:00",
+     "home": "CANSA Basket",
+     "away": "AS Monaco Basket 3",
+     "cansaHome": true,
+     "day": 7
+    },
+    {
      "date": "2027-03-27T14:00:00",
      "home": "CANSA Basket",
      "away": "Saint Martin Basket Club",
@@ -145,9 +173,23 @@
      "day": 9
     },
     {
+     "date": "2027-04-03T00:00:00",
+     "home": "US Grassoise 2",
+     "away": "CANSA Basket",
+     "cansaHome": false,
+     "day": 9
+    },
+    {
      "date": "2027-04-10T14:00:00",
      "home": "CANSA Basket",
      "away": "Le Cannet Cote D'azur Basket",
+     "cansaHome": true,
+     "day": 10
+    },
+    {
+     "date": "2027-04-10T14:00:00",
+     "home": "CANSA Basket",
+     "away": "Le Cannet Cote D'azur Basket 2",
      "cansaHome": true,
      "day": 10
     }
